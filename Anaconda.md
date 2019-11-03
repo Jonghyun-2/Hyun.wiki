@@ -13,7 +13,7 @@
 * conda env
 * conda install
     * -c --channel
-        * 해당 채널에서 받아옴 "conda-forge" "pkgs"함
+        * 해당 채널에서 받아옴 "conda-forge" "pkgs"
     * 
 * conda remove
 * conda create
