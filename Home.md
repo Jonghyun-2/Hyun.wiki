@@ -1,2 +1,7 @@
 # Git bash
 
+# Anaconda
+
+# Linux
+
+
