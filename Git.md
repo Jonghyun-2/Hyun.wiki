@@ -1,4 +1,8 @@
 ## Git
+---
+### 버전 관리 프로그램
+
+## Git
 * git init
 * git status
 * git add
