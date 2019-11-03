@@ -1,15 +1,17 @@
-# 명령어 모음
+# Git bash
 
 ## Git
 * git init
 * git status
-    * 현 
 * git add
 * git commit
+    * -a, --add
+    * -m, --message
 
 * git branch 
 * git checkout
-  * **-b** branch option 추가시 branch와 동시에 실행
+  * -b, --branch
+
 ## Github
 * git pull
 * git push
