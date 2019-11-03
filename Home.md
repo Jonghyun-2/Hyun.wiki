@@ -7,7 +7,7 @@
     * Opencv
     
 
-# Git bash
+# Git
 
 # Anaconda
 
