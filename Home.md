@@ -6,6 +6,8 @@
 * Python
     * keras
     * Opencv
+    * OCR(Optical Character Recognition)
+        * pytesseract install : 
     
 
 # Git
