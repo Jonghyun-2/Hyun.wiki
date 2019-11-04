@@ -18,6 +18,7 @@
 * conda install
     * -c --channel
         * 해당 채널에서 받아옴 "conda-forge" "pkgs"
+        * https://anaconda.org/ 패키지명 입력시 channel 과 version 확인가능
     * conda install "pkgs" : 패키지 설치
 
 * conda remove
