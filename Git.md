@@ -12,11 +12,12 @@
 * git clone <URL>
 
 ### branch option
-* git clone
+
 * git branch 
 * git checkout
   * -b, --branch
 
 ## Github
+* git clone
 * git pull
 * git push
