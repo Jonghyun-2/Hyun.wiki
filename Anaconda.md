@@ -29,6 +29,3 @@
 
 * conda activate "env name" : 가상환경 활성화
 * conda deactivate
-
-## Conclusion
-* conda create -n "env" python=3.6.x anaconda로 가상환경 생성시 conda version이 4.5로 생성되지만 min conda version = 4.7 이여서 문제 발생중 해당 가상환경의 install, update 불가능 (conda update conda 불가능)
