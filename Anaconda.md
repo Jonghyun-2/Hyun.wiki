@@ -5,7 +5,7 @@
 * numpy
 * pandas
 * opencv
-* keras(Keras-gpu)
+* Tensorflow
 * matpoltlib
 
 ## command
