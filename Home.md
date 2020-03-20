@@ -7,9 +7,6 @@
     * keras
     * Opencv
     * OCR(Optical Character Recognition)
-        * pytesseract install : 
-    
-
 # Git
 ---
 * install : https://git-scm.com/
@@ -17,7 +14,5 @@
 # Anaconda
 ---
 * install : https://www.anaconda.com
-
-# Linux
 
 
